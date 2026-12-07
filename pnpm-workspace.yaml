@@ -1,8 +1,11 @@
 pmOnFail: ignore
 
 minimumReleaseAgeExclude:
-  - '@next/*'
+  - "@next/*"
   - next
 
 allowBuilds:
-  '@parcel/watcher': set this to true or false
+  "@parcel/watcher": set this to true or false
+
+onlyBuiltDependencies:
+  - "@parcel/watcher"
