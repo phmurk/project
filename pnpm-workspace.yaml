@@ -9,3 +9,10 @@ allowBuilds:
 
 onlyBuiltDependencies:
   - "@parcel/watcher"
+
+
+packages:
+  - '.'
+
+onlyBuiltDependencies:
+  - '@parcel/watcher'
