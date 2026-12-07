@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<resorts>
+  <resort id="1">
+    <name>Лесная гавань</name>
+    <region>Кавказские Минеральные Воды</region>
+    <location>Кисловодск</location>
+    <type>Горы и воздух</type>
+    <rating>4.9</rating>
+    <price>8900</price>
+    <description>Тихий парк, термальный комплекс и программы восстановления в сердце курортного региона.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>forest</accent>
+  </resort>
+  <resort id="2">
+    <name>Морской бриз</name>
+    <region>Черноморское побережье</region>
+    <location>Сочи</location>
+    <type>Море и солнце</type>
+    <rating>4.8</rating>
+    <price>11200</price>
+    <description>Мягкий климат, прогулки у моря и бережные wellness-программы круглый год.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>sea</accent>
+  </resort>
+  <resort id="3">
+    <name>Тихие воды</name>
+    <region>Алтай</region>
+    <location>Белокуриха</location>
+    <type>Природа и покой</type>
+    <rating>4.9</rating>
+    <price>7600</price>
+    <description>Сосновые склоны, термальные источники и отдых в ритме природы.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>mountain</accent>
+  </resort>
+  <resort id="4">
+    <name>Солнечный берег</name>
+    <region>Черноморское побережье</region>
+    <location>Геленджик</location>
+    <type>Море и солнце</type>
+    <rating>4.7</rating>
+    <price>9800</price>
+    <description>Просторные террасы, wellness-ритуалы и неспешные дни у моря.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>sun</accent>
+  </resort>
+</resorts>
