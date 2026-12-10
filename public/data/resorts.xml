@@ -1,47 +1,282 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <resorts>
   <resort id="1">
-    <name>Лесная гавань</name>
-    <region>Кавказские Минеральные Воды</region>
-    <location>Кисловодск</location>
-    <type>Горы и воздух</type>
+    <name>Нарочанский берег</name>
+    <region>Минская область</region>
+    <location>к. п. Нарочь, озеро Нарочь</location>
+    <type>Озеро и сосны</type>
     <rating>4.9</rating>
-    <price>8900</price>
-    <description>Тихий парк, термальный комплекс и программы восстановления в сердце курортного региона.</description>
-    <image>/images/resort-hero.png</image>
-    <accent>forest</accent>
-  </resort>
-  <resort id="2">
-    <name>Морской бриз</name>
-    <region>Черноморское побережье</region>
-    <location>Сочи</location>
-    <type>Море и солнце</type>
-    <rating>4.8</rating>
-    <price>11200</price>
-    <description>Мягкий климат, прогулки у моря и бережные wellness-программы круглый год.</description>
+    <price>265</price>
+    <description>Санаторий на берегу самого крупного озера Беларуси в окружении векового соснового бора и минеральных источников.</description>
     <image>/images/resort-hero.png</image>
     <accent>sea</accent>
+    <coordinates x="295" y="185" />
+    <profiles>
+      <profile>Кардиология и сосуды</profile>
+      <profile>Органы дыхания</profile>
+      <profile>Нервная система и сон</profile>
+    </profiles>
+    <procedures>
+      <procedure duration="25 мин" category="Бальнеотерапия">Минеральные хлоридно-натриевые ванны из скважины Нарочь</procedure>
+      <procedure duration="30 мин" category="Грязелечение">Аппликации сапропелевых грязей озера Дикое</procedure>
+      <procedure duration="45 мин" category="Климатотерапия">Скандинавская ходьба вдоль побережья Нарочи</procedure>
+      <procedure duration="20 мин" category="Ингаляторий">Спелеотерапия и хвойно-морские ингаляции</procedure>
+    </procedures>
+    <rooms>
+      <room area="26 м²" capacity="1–2 гостя" price="265 BYN / сутки">Стандарт с балконом и видом на сосновый лес</room>
+      <room area="42 м²" capacity="2 гостя" price="340 BYN / сутки">Джуниор с панорамой на озеро Нарочь</room>
+      <room area="64 м²" capacity="2–4 гостя" price="430 BYN / сутки">Озёрный люкс с террасой и гостиной</room>
+    </rooms>
+    <nutrition>
+      <type>Пятиразовое диетическое питание по заказному меню</type>
+      <details>Столы № 5, 8, 9 и 10, блюда из озёрной рыбы, местные ягоды, цельнозерновая выпечка и фитобар на основе белорусских трав.</details>
+    </nutrition>
+    <doctors>
+      <doctor specialty="Врач-кардиолог высшей категории" experience="19 лет">Елена Викторовна Савицкая</doctor>
+      <doctor specialty="Физиотерапевт, курортолог" experience="14 лет">Сергей Николаевич Карпович</doctor>
+    </doctors>
+    <schedule>
+      <slot time="07:30">Утренняя дыхательная гимнастика на пирсе озера Нарочь</slot>
+      <slot time="08:30">Тёплый завтрак и приём минеральной воды в бювете</slot>
+      <slot time="10:00">Бальнеопроцедуры, сапропелевые аппликации и массаж</slot>
+      <slot time="13:15">Обед по индивидуальному рациону и тихий отдых</slot>
+      <slot time="16:00">Терренкур по сосновому парку и плавание в бассейне</slot>
+      <slot time="18:45">Ужин и вечерний травяной сбор у воды</slot>
+    </schedule>
+    <reviews>
+      <review author="Ольга Мельник" city="Минск" stay="14 дней, кардиопрограмма" rating="5.0">Нарочанский воздух пахнет хвоей и водой. Через неделю нормализовалось давление и исчезла тяжесть в ногах.</review>
+      <review author="Андрей Жуковский" city="Гродно" stay="10 дней, антистресс" rating="4.9">Очень тихо, ухоженная набережная и чёткое расписание процедур без очередей.</review>
+    </reviews>
   </resort>
+
+  <resort id="2">
+    <name>Браславская лагуна</name>
+    <region>Витебская область</region>
+    <location>г. Браслав, озеро Дривяты</location>
+    <type>Озёрный край</type>
+    <rating>4.8</rating>
+    <price>240</price>
+    <description>Уединённый оздоровительный комплекс среди Браславских озёр: чистый северный воздух, водолечение и мягкая перезагрузка.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>forest</accent>
+    <coordinates x="355" y="95" />
+    <profiles>
+      <profile>Нервная система и сон</profile>
+      <profile>Органы дыхания</profile>
+      <profile>Обмен веществ</profile>
+    </profiles>
+    <procedures>
+      <procedure duration="25 мин" category="Водолечение">Хвойно-жемчужные и йодобромные ванны</procedure>
+      <procedure duration="40 мин" category="Термотерапия">Кедровая бочка и контрастный душ Шарко</procedure>
+      <procedure duration="35 мин" category="Реабилитация">Массаж воротниковой зоны и спины</procedure>
+    </procedures>
+    <rooms>
+      <room area="25 м²" capacity="1–2 гостя" price="240 BYN / сутки">Эко-стандарт из натурального дерева</room>
+      <room area="46 м²" capacity="2–3 гостя" price="315 BYN / сутки">Полулюкс с выходом к озёрному променаду</room>
+    </rooms>
+    <nutrition>
+      <type>Четырёхразовое сбалансированное питание</type>
+      <details>Фермерские молочные продукты Витебщины, запечённый судак, клюквенные и брусничные морсы, низкосолевое меню.</details>
+    </nutrition>
+    <doctors>
+      <doctor specialty="Врач-невролог, сомнолог" experience="15 лет">Татьяна Игоревна Новик</doctor>
+      <doctor specialty="Терапевт-диетолог" experience="12 лет">Алексей Петрович Дубовик</doctor>
+    </doctors>
+    <schedule>
+      <slot time="08:00">Суставная разминка на берегу озера Дривяты</slot>
+      <slot time="09:00">Завтрак и встреча с лечащим врачом</slot>
+      <slot time="10:30">Жемчужные ванны и расслабляющий массаж</slot>
+      <slot time="13:30">Обед и дневной отдых с видом на озёра</slot>
+      <slot time="16:00">Прогулка по экотропе парка «Браславские озёра»</slot>
+      <slot time="19:00">Ужин и спокойный вечер в фитобаре</slot>
+    </schedule>
+    <reviews>
+      <review author="Ирина Козловская" city="Витебск" stay="7 дней, восстановление сна" rating="4.8">Идеальное место, чтобы выдохнуть от города. Просыпаться под шум воды на Дривятах — лучшее лекарство.</review>
+    </reviews>
+  </resort>
+
   <resort id="3">
-    <name>Тихие воды</name>
-    <region>Алтай</region>
-    <location>Белокуриха</location>
-    <type>Природа и покой</type>
+    <name>Свитязянский бор</name>
+    <region>Гродненская область</region>
+    <location>Новогрудский р-н, озеро Свитязь</location>
+    <type>Заповедный лес</type>
     <rating>4.9</rating>
-    <price>7600</price>
-    <description>Сосновые склоны, термальные источники и отдых в ритме природы.</description>
+    <price>250</price>
+    <description>Хвойно-дубовая роща у прозрачного карстового озера Свитязь, сильная база для лечения суставов и позвоночника.</description>
     <image>/images/resort-hero.png</image>
     <accent>mountain</accent>
+    <coordinates x="215" y="325" />
+    <profiles>
+      <profile>Опорно-двигательный аппарат</profile>
+      <profile>Кардиология и сосуды</profile>
+      <profile>Нервная система и сон</profile>
+    </profiles>
+    <procedures>
+      <procedure duration="30 мин" category="Грязелечение">Торфяные и сапропелевые обёртывания для суставов</procedure>
+      <procedure duration="40 мин" category="ЛФК">Кинезиотерапия и вытяжение позвоночника в бассейне</procedure>
+      <procedure duration="25 мин" category="Физиотерапия">Магнитотерапия и ударно-волновая терапия</procedure>
+    </procedures>
+    <rooms>
+      <room area="28 м²" capacity="1–2 гостя" price="250 BYN / сутки">Лесной стандарт с ортопедической кроватью</room>
+      <room area="44 м²" capacity="2 гостя" price="330 BYN / сутки">Парковый сьют с балконом</room>
+      <room area="70 м²" capacity="2–4 гостя" price="410 BYN / сутки">Двухкомнатный люкс у лесной аллеи</room>
+    </rooms>
+    <nutrition>
+      <type>Лечебное питание с контролем минерального баланса</type>
+      <details>Блюда на пару, нежирная говядина и птица, сезонные овощи Гродненщины и отвары шиповника.</details>
+    </nutrition>
+    <doctors>
+      <doctor specialty="Врач-реабилитолог, ортопед" experience="17 лет">Дмитрий Олегович Ярошевич</doctor>
+      <doctor specialty="Физиотерапевт" experience="13 лет">Марина Анатольевна Войтко</doctor>
+    </doctors>
+    <schedule>
+      <slot time="07:45">Суставная гимнастика в тени свитязянских дубов</slot>
+      <slot time="08:45">Завтрак и утренний обход</slot>
+      <slot time="10:15">Гидрокинезиотерапия и грязевые аппликации</slot>
+      <slot time="13:30">Обед и послеобеденный сон</slot>
+      <slot time="16:00">Круговой маршрут вокруг озера Свитязь (5 км)</slot>
+      <slot time="19:00">Ужин и тёплый фиточай</slot>
+    </schedule>
+    <reviews>
+      <review author="Виктор Статкевич" city="Барановичи" stay="14 дней, программа для спины" rating="5.0">Бассейн с вытяжением и грязи реально сняли боль в пояснице. Вода в Свитязи кристально чистая.</review>
+    </reviews>
   </resort>
+
   <resort id="4">
-    <name>Солнечный берег</name>
-    <region>Черноморское побережье</region>
-    <location>Геленджик</location>
-    <type>Море и солнце</type>
+    <name>Беловежская криница</name>
+    <region>Брестская область</region>
+    <location>Каменецкий р-н, р. Лесная</location>
+    <type>Пуща и дыхание</type>
+    <rating>4.8</rating>
+    <price>255</price>
+    <description>Реликтовый лес на границе Беловежской пущи, мягкий южный климат Беларуси и программы восстановления лёгких и иммунитета.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>forest</accent>
+    <coordinates x="110" y="455" />
+    <profiles>
+      <profile>Органы дыхания</profile>
+      <profile>ЖКТ и обмен веществ</profile>
+      <profile>Аллергология и иммунитет</profile>
+    </profiles>
+    <procedures>
+      <procedure duration="30 мин" category="Пульмонология">Галокамера и небулайзерная фитотерапия</procedure>
+      <procedure duration="20 мин" category="Питьевое лечение">Курс слабоминерализованной воды из собственной скважины</procedure>
+      <procedure duration="45 мин" category="Бальнеотерапия">Сухие углекислые ванны и подводный душ-массаж</procedure>
+    </procedures>
+    <rooms>
+      <room area="27 м²" capacity="1–2 гостя" price="255 BYN / сутки">Стандарт с видом на сосновую просеку</room>
+      <room area="45 м²" capacity="2–3 гостя" price="335 BYN / сутки">Семейный полулюкс с лоджией</room>
+    </rooms>
+    <nutrition>
+      <type>Щадящее пятиразовое питание</type>
+      <details>Безглютеновые и гипоаллергенные позиции по запросу, запечённые яблоки, травяные сборы пущи.</details>
+    </nutrition>
+    <doctors>
+      <doctor specialty="Врач-пульмонолог" experience="18 лет">Наталья Сергеевна Демидюк</doctor>
+      <doctor specialty="Гастроэнтеролог" experience="14 лет">Игорь Васильевич Романюк</doctor>
+    </doctors>
+    <schedule>
+      <slot time="07:30">Прогулка вдоль реки Лесная и дыхательные упражнения</slot>
+      <slot time="08:30">Завтрак и приём воды в криничном бювете</slot>
+      <slot time="10:00">Соляная пещера, сухие углекислые ванны</slot>
+      <slot time="13:00">Обед и отдых на свежем воздухе</slot>
+      <slot time="16:00">Велопрогулка или пеший терренкур к пуще</slot>
+      <slot time="18:45">Ужин и вечерний отдых</slot>
+    </schedule>
+    <reviews>
+      <review author="Светлана Бондарь" city="Брест" stay="12 дней, лёгкое дыхание" rating="4.9">После перенесённой пневмонии здесь буквально задышала полной грудью. Питание очень мягкое и вкусное.</review>
+    </reviews>
+  </resort>
+
+  <resort id="5">
+    <name>Припятский плёс</name>
+    <region>Гомельская область</region>
+    <location>г. Мозырь, река Припять</location>
+    <type>Солнце и река</type>
     <rating>4.7</rating>
-    <price>9800</price>
-    <description>Просторные террасы, wellness-ритуалы и неспешные дни у моря.</description>
+    <price>225</price>
+    <description>Санаторий в тёплом Полесье на высоком берегу Припяти: минеральные источники, грязелечение и восстановление пищеварения.</description>
     <image>/images/resort-hero.png</image>
     <accent>sun</accent>
+    <coordinates x="460" y="510" />
+    <profiles>
+      <profile>ЖКТ и обмен веществ</profile>
+      <profile>Опорно-двигательный аппарат</profile>
+      <profile>Кардиология и сосуды</profile>
+    </profiles>
+    <procedures>
+      <procedure duration="25 мин" category="Питьевое лечение">Сульфатно-хлоридная минеральная вода Полесья</procedure>
+      <procedure duration="30 мин" category="Бальнеотерапия">Скипидарные и бишофитные ванны</procedure>
+      <procedure duration="40 мин" category="Физиотерапия">Озокерито-парафиновые аппликации</procedure>
+    </procedures>
+    <rooms>
+      <room area="26 м²" capacity="1–2 гостя" price="225 BYN / сутки">Речной стандарт с балконом</room>
+      <room area="43 м²" capacity="2 гостя" price="295 BYN / сутки">Панорамный номер с видом на пойму Припяти</room>
+    </rooms>
+    <nutrition>
+      <type>Полесское лечебное меню</type>
+      <details>Диеты № 1, 5 и 9, тёплые супы-пюре, блюда из речной рыбы, печёная тыква и домашний кефир.</details>
+    </nutrition>
+    <doctors>
+      <doctor specialty="Гастроэнтеролог, терапевт" experience="20 лет">Людмила Павловна Шевцова</doctor>
+      <doctor specialty="Врач ЛФК" experience="11 лет">Максим Андреевич Ковалёв</doctor>
+    </doctors>
+    <schedule>
+      <slot time="07:45">Утренний приём тёплой минеральной воды</slot>
+      <slot time="08:30">Завтрак и измерение давления</slot>
+      <slot time="10:00">Ванны, парафин и физиопроцедуры</slot>
+      <slot time="13:00">Обед и тихий час</slot>
+      <slot time="16:00">Прогулка по набережной Припяти</slot>
+      <slot time="19:00">Лёгкий ужин и вечерний концерт</slot>
+    </schedule>
+    <reviews>
+      <review author="Вадим Ткаченко" city="Гомель" stay="10 дней, ЖКТ-курс" rating="4.7">Самый солнечный и тёплый регион, вкусная диетическая кухня и очень сильная гастроэнтерология.</review>
+    </reviews>
+  </resort>
+
+  <resort id="6">
+    <name>Березинские сосны</name>
+    <region>Могилёвская область</region>
+    <location>г. Бобруйск, река Березина</location>
+    <type>Хвоя и источники</type>
+    <rating>4.8</rating>
+    <price>235</price>
+    <description>Сосновый массив на излучине Березины с собственными сероводородными и рассольными источниками для сердца и сосудов.</description>
+    <image>/images/resort-hero.png</image>
+    <accent>sea</accent>
+    <coordinates x="490" y="365" />
+    <profiles>
+      <profile>Кардиология и сосуды</profile>
+      <profile>Опорно-двигательный аппарат</profile>
+      <profile>Нервная система и сон</profile>
+    </profiles>
+    <procedures>
+      <procedure duration="20 мин" category="Бальнеотерапия">Природные рассольные и сероводородные ванны</procedure>
+      <procedure duration="35 мин" category="Гидротерапия">Лечебный бассейн с минеральной водой</procedure>
+      <procedure duration="30 мин" category="Физиотерапия">Прессотерапия и лимфодренаж</procedure>
+    </procedures>
+    <rooms>
+      <room area="28 м²" capacity="1–2 гостя" price="235 BYN / сутки">Сосновый стандарт</room>
+      <room area="46 м²" capacity="2 гостя" price="310 BYN / сутки">Речной полулюкс с видом на Березину</room>
+    </rooms>
+    <nutrition>
+      <type>Кардио- и метаболическое питание</type>
+      <details>Ограниченное содержание соли, омега-богатые блюда, гречневая и овсяная каши, отвары боярышника и мяты.</details>
+    </nutrition>
+    <doctors>
+      <doctor specialty="Кардиолог, терапевт" experience="16 лет">Олег Владимирович Сидоренко</doctor>
+      <doctor specialty="Реабилитолог" experience="12 лет">Вероника Юрьевна Лаптева</doctor>
+    </doctors>
+    <schedule>
+      <slot time="07:30">Утренняя ходьба по сосновой аллее вдоль Березины</slot>
+      <slot time="08:30">Завтрак и ЭКГ-контроль по графику</slot>
+      <slot time="10:00">Минеральные ванны и прессотерапия</slot>
+      <slot time="13:15">Обед и отдых</slot>
+      <slot time="15:45">Минеральный бассейн и сауна</slot>
+      <slot time="18:45">Ужин и спокойная прогулка у реки</slot>
+    </schedule>
+    <reviews>
+      <review author="Галина Петрусевич" city="Могилёв" stay="14 дней, сосудистая программа" rating="4.8">Очень сильная лечебная база: рассольные ванны и лимфодренаж убрали отёки и вернули лёгкость.</review>
+    </reviews>
   </resort>
 </resorts>

@@ -1,8 +1,103 @@
-import { Heart, Leaf, ShieldCheck } from 'lucide-react'
-import { RequestButton } from '@/components/site/request-button'
+import { Heart, Leaf, ShieldCheck } from "lucide-react";
+import { RequestButton } from "@/components/site/request-button";
 
-export const metadata = { title: 'О VitaResort — VitaResort', description: 'История и ценности сети санаторно-курортных учреждений VitaResort.' }
+export const metadata = {
+  title: "О VitaResort — VitaResort",
+  description:
+    "История и ценности сети санаторно-курортных учреждений VitaResort.",
+};
 
 export default function AboutPage() {
-  return <main><section className="page-intro"><div className="container"><div className="section-kicker">Место для хорошего самочувствия</div><h1 className="page-title">Мы — VitaResort</h1><p>Сеть санаторно-курортных мест, объединённых простой идеей: отдых должен помогать жить лучше.</p></div></section><section className="feature-band"><div className="feature-image" role="img" aria-label="Природа у курортного комплекса"/><div className="feature-copy"><div className="section-kicker">Наша философия</div><h2>Больше внимания.<br/>Меньше спешки.</h2><p>Мы верим в силу простых вещей: свежего воздуха, тёплого отношения, красивых пейзажей и времени, которое вы посвящаете себе.</p><p>Поэтому в VitaResort мы объединяем комфортные курорты и команду, для которой гостеприимство — это прежде всего искренняя забота.</p></div></section><section className="section"><div className="container"><div className="section-heading"><div><div className="section-kicker">Что для нас важно</div><h2>Три принципа VitaResort</h2></div></div><div className="service-grid"><article className="service-card"><div className="service-icon"><Heart aria-hidden="true"/></div><h2>Человечность</h2><p>Слушаем, замечаем детали и относимся к каждому гостю с вниманием.</p></article><article className="service-card"><div className="service-icon"><Leaf aria-hidden="true"/></div><h2>Связь с природой</h2><p>Выбираем места, где красота окружающего мира становится частью отдыха.</p></article><article className="service-card"><div className="service-icon"><ShieldCheck aria-hidden="true"/></div><h2>Надёжность</h2><p>Создаём понятный и комфортный опыт на каждом этапе поездки.</p></article></div></div></section><section className="section" style={{paddingTop: 0}}><div className="container"><div className="cta-panel"><div><h2>Откройте VitaResort</h2><p>Ваше место для отдыха уже ждёт.</p></div><RequestButton className="button button-light" options={{ kind: 'consultation' }}>Получить консультацию <span aria-hidden="true">→</span></RequestButton></div></div></section></main>
+  return (
+    <main>
+      <section className="page-intro">
+        <div className="container">
+          <div className="section-kicker">Место для хорошего самочувствия</div>
+          <h1 className="page-title">Мы — VitaResort</h1>
+          <p>
+            Сеть санаторно-курортных мест, объединённых простой идеей: отдых
+            должен помогать жить лучше.
+          </p>
+        </div>
+      </section>
+      <section className="feature-band">
+        <div
+          className="feature-image"
+          role="img"
+          aria-label="Природа у курортного комплекса"
+        />
+        <div className="feature-copy">
+          <div className="section-kicker">Наша философия</div>
+          <h2>
+            Больше внимания.
+            <br />
+            Меньше спешки.
+          </h2>
+          <p>
+            Мы верим в силу простых вещей: свежего воздуха, тёплого отношения,
+            красивых пейзажей и времени, которое вы посвящаете себе.
+          </p>
+          <p>
+            Поэтому в VitaResort мы объединяем комфортные курорты и команду, для
+            которой гостеприимство — это прежде всего искренняя забота.
+          </p>
+        </div>
+      </section>
+      <section className="section">
+        <div className="container">
+          <div className="section-heading">
+            <div>
+              <div className="section-kicker">Что для нас важно</div>
+              <h2>Три принципа VitaResort</h2>
+            </div>
+          </div>
+          <div className="service-grid">
+            <article className="service-card">
+              <div className="service-icon">
+                <Heart aria-hidden="true" />
+              </div>
+              <h2>Человечность</h2>
+              <p>
+                Слушаем, замечаем детали и относимся к каждому гостю с
+                вниманием.
+              </p>
+            </article>
+            <article className="service-card">
+              <div className="service-icon">
+                <Leaf aria-hidden="true" />
+              </div>
+              <h2>Связь с природой</h2>
+              <p>
+                Выбираем места, где красота окружающего мира становится частью
+                отдыха.
+              </p>
+            </article>
+            <article className="service-card">
+              <div className="service-icon">
+                <ShieldCheck aria-hidden="true" />
+              </div>
+              <h2>Надёжность</h2>
+              <p>Создаём понятный и комфортный опыт на каждом этапе поездки.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section className="section" style={{ paddingTop: 0 }}>
+        <div className="container">
+          <div className="cta-panel">
+            <div>
+              <h2>Откройте VitaResort</h2>
+              <p>Ваше место для отдыха уже ждёт.</p>
+            </div>
+            <RequestButton
+              className="button button-light"
+              options={{ kind: "consultation" }}
+            >
+              Получить консультацию <span aria-hidden="true">→</span>
+            </RequestButton>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
 }
