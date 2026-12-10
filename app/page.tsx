@@ -4,9 +4,25 @@ import { ResortCard, type Resort } from "@/components/site/resort-card";
 import { RequestButton } from "@/components/site/request-button";
 import { getResorts } from "@/lib/resorts";
 import { TrustSection } from "@/components/site/trust-section";
+import { ResortMap } from "@/components/site/resort-map";
+import {
+  ReviewsSection,
+  type ReviewItem,
+} from "@/components/site/reviews-section";
 
 export default async function HomePage() {
-  const resorts = (await getResorts()).slice(0, 3);
+  // const resorts = (await getResorts()).slice(0, 3);
+  const allResorts = await getResorts();
+  const resorts = allResorts.slice(0, 3);
+
+  const reviews: ReviewItem[] = allResorts.flatMap((resort) =>
+    resort.reviews.map((review) => ({
+      ...review,
+      resortId: resort.id,
+      resortName: resort.name,
+    })),
+  );
+
   return (
     <main>
       <div className="first-screen">
@@ -96,7 +112,8 @@ export default async function HomePage() {
         </div>
       </section>
       <TrustSection />
-      <section className="section">
+      <ResortMap resorts={allResorts} />
+      <section className="section start-band">
         <div className="container">
           <div className="section-heading">
             <div>
@@ -127,7 +144,9 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
-      <section className="section" style={{ paddingTop: 0 }}>
+      <ReviewsSection reviews={reviews} />
+      <section className="section">
+        {/* style={{ paddingTop: 0 }} */}
         <div className="container">
           <div className="cta-panel">
             <div>
