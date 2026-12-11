@@ -67,64 +67,65 @@ export function ReviewsSection({ reviews }: { reviews: ReviewItem[] }) {
             <div className="section-kicker">Впечатления гостей</div>
             <h2 id="reviews-title">Отзывы об отдыхе и лечении</h2>
           </div>
-
-          <div className="reviews-controls">
-            <button
-              type="button"
-              className="reviews-arrow"
-              aria-label="Предыдущий отзыв"
-              onClick={() => move(-1)}
-            >
-              <ChevronLeft size={19} aria-hidden="true" />
-            </button>
-            <button
-              type="button"
-              className="reviews-arrow"
-              aria-label="Следующий отзыв"
-              onClick={() => move(1)}
-            >
-              <ChevronRight size={19} aria-hidden="true" />
-            </button>
-          </div>
         </div>
 
-        <div className="reviews-viewport">
-          <div
-            className={`reviews-track${animate ? " is-animated" : ""}`}
-            style={trackStyle}
-            onTransitionEnd={handleTransitionEnd}
+        <div className="reviews-carousel">
+          <button
+            type="button"
+            className="reviews-arrow"
+            aria-label="Предыдущий отзыв"
+            onClick={() => move(-1)}
           >
-            {slides.map((review, i) => (
-              <div
-                key={`${review.resortId}-${review.author}-${i}`}
-                className="review-slide"
-              >
-                <article className="review-card">
-                  <div className="review-top">
-                    <span className="rating">
-                      <Star aria-hidden="true" />
-                      {review.rating}
-                    </span>
-                    <Link
-                      className="review-resort-link"
-                      href={`/resorts/${review.resortId}`}
-                    >
-                      {review.resortName}
-                    </Link>
-                  </div>
+            <ChevronLeft size={20} aria-hidden="true" />
+          </button>
 
-                  <blockquote>«{review.text}»</blockquote>
+          <div className="reviews-viewport">
+            <div
+              className={`reviews-track${animate ? " is-animated" : ""}`}
+              style={trackStyle}
+              onTransitionEnd={handleTransitionEnd}
+            >
+              {slides.map((review, i) => (
+                <div
+                  key={`${review.resortId}-${review.author}-${i}`}
+                  className="review-slide"
+                >
+                  <article className="review-card">
+                    <div className="review-top">
+                      <span className="rating">
+                        <Star aria-hidden="true" />
+                        {review.rating}
+                      </span>
+                      <Link
+                        className="review-resort-link"
+                        href={`/resorts/${review.resortId}`}
+                      >
+                        {review.resortName}
+                      </Link>
+                    </div>
 
-                  <div className="review-author">
-                    <strong>{review.author}</strong>
-                    <span>
-                      {review.city} · {review.stay}
-                    </span>
-                  </div>
-                </article>
-              </div>
-            ))}
+                    <blockquote>«{review.text}»</blockquote>
+
+                    <div className="review-author">
+                      <strong>{review.author}</strong>
+                      <span>
+                        {review.city} · {review.stay}
+                      </span>
+                    </div>
+                  </article>
+                </div>
+              ))}
+            </div>
           </div>
+
+          <button
+            type="button"
+            className="reviews-arrow"
+            aria-label="Следующий отзыв"
+            onClick={() => move(1)}
+          >
+            <ChevronRight size={20} aria-hidden="true" />
+          </button>
         </div>
       </div>
     </section>

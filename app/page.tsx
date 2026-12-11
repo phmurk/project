@@ -9,6 +9,7 @@ import {
   ReviewsSection,
   type ReviewItem,
 } from "@/components/site/reviews-section";
+import { FaqSection } from "@/components/site/faq-section";
 
 export default async function HomePage() {
   // const resorts = (await getResorts()).slice(0, 3);
@@ -144,6 +145,7 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+      <FaqSection />
       <ReviewsSection reviews={reviews} />
       <section className="section">
         {/* style={{ paddingTop: 0 }} */}
