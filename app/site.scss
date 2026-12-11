@@ -16,7 +16,8 @@ $serif: Georgia, "Times New Roman", serif;
   left: 0;
   right: 0;
   z-index: 40;
-  background: rgba($paper, 0.92);
+  background: rgba($paper, 0.8);
+  // background: #202d24;
   backdrop-filter: blur(10px);
   transform: translateY(0);
   opacity: 1;
@@ -1451,5 +1452,236 @@ button.text-link {
 
   .faq-answer {
     padding: 12px 12px 10px;
+  }
+}
+
+.history-section {
+  // background: #dcebe6;
+  border-top: 1px solid $line;
+  border-bottom: 1px solid $line;
+}
+
+.timeline-board {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-rows: auto 96px auto;
+  gap: 16px 22px;
+  align-items: stretch;
+}
+
+// 2012 и 2020 — в верхнем ряду над волной
+.timeline-card--2012 {
+  grid-row: 1;
+  grid-column: 2 / 4;
+}
+
+.timeline-card--2020 {
+  grid-row: 1;
+  grid-column: 4 / 6;
+}
+
+// Волнистая линия — по центру между рядами
+.timeline-wave-wrap {
+  grid-row: 2;
+  grid-column: 1 / -1;
+  position: relative;
+  height: 96px;
+}
+
+// 2008, 2016 и 2024 — в нижнем ряду под волной
+.timeline-card--2008 {
+  grid-row: 3;
+  grid-column: 1 / 3;
+}
+
+.timeline-card--2016 {
+  grid-row: 3;
+  grid-column: 3 / 5;
+}
+
+.timeline-card--2024 {
+  grid-row: 3;
+  grid-column: 5 / 7;
+}
+
+.timeline-wave-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.timeline-wave-nodes {
+  position: absolute;
+  inset: 0;
+}
+
+.timeline-node {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  padding: 8px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  // Вертикальный соединитель от волны к карточке
+  &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 1.5px;
+    height: 30px;
+    transform: translateX(-50%);
+    background: $green;
+    opacity: 0.45;
+  }
+
+  // Для верхних карточек (2012, 2020) линия тянется вверх
+  &.is-top::after {
+    bottom: calc(50% + 10px);
+  }
+
+  // Для нижних карточек (2008, 2016, 2024) линия тянется вниз
+  &.is-bottom::after {
+    top: calc(50% + 10px);
+  }
+}
+
+.timeline-dot {
+  display: block;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1c4637;
+  border: 3px solid #ecf3f0;
+  box-shadow: 0 0 0 2px rgba(28, 70, 55, 0.25);
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.timeline-node:hover .timeline-dot,
+.timeline-node.is-active .timeline-dot {
+  background: $green;
+  transform: scale(1.25);
+  box-shadow: 0 0 0 5px rgba(26, 84, 107, 0.22);
+}
+
+.timeline-card {
+  display: flex;
+  flex-direction: column;
+  padding: 22px 24px;
+  background: #ecf3f0;
+  border: 1px solid #bfd2cc;
+  border-radius: 6px;
+  transition:
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    background-color 0.3s ease;
+
+  &.is-active,
+  &:hover {
+    border-color: #1a546b;
+    background: #e6f0ec;
+    transform: translateY(-2px);
+  }
+
+  p {
+    margin: 0;
+    color: $muted;
+    font-size: 13px;
+    line-height: 1.72;
+  }
+}
+
+.timeline-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #cde0d9;
+}
+
+.timeline-year {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background: #357a62;
+  color: #e8f1ee;
+  font: 700 26px/1.1 $serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  transition: background-color 0.22s ease;
+}
+
+.timeline-card.is-active .timeline-year,
+.timeline-card:hover .timeline-year {
+  background: $green;
+}
+
+.timeline-label {
+  color: #357a62;
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: right;
+}
+
+@media (max-width: 1024px) {
+  .timeline-wave-wrap {
+    display: none;
+  }
+
+  .timeline-board {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 14px;
+  }
+
+  .timeline-card--2008,
+  .timeline-card--2012,
+  .timeline-card--2016,
+  .timeline-card--2020,
+  .timeline-card--2024 {
+    grid-row: auto;
+    grid-column: auto;
+  }
+
+  .timeline-card {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+  .timeline-card-head {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: 0;
+    border-right: 1px solid #cde0d9;
+    padding-right: 16px;
+  }
+
+  .timeline-label {
+    text-align: left;
+  }
+}
+
+@media (max-width: 640px) {
+  .timeline-card {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .timeline-card-head {
+    flex-direction: row;
+    align-items: center;
+    border-right: 0;
+    border-bottom: 1px solid #cde0d9;
+    padding-right: 0;
+    padding-bottom: 10px;
   }
 }

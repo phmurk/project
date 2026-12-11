@@ -1,5 +1,6 @@
 import { Heart, Leaf, ShieldCheck } from "lucide-react";
 import { RequestButton } from "@/components/site/request-button";
+import { HistoryTimeline } from "@/components/site/history-timeline";
 
 export const metadata = {
   title: "О VitaResort — VitaResort",
@@ -43,6 +44,7 @@ export default function AboutPage() {
           </p>
         </div>
       </section>
+      <HistoryTimeline />
       <section className="section">
         <div className="container">
           <div className="section-heading">
